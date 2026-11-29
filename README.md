@@ -4,8 +4,8 @@
 
 > **AstraForge — AI 3D for games. The current version lives at [dops.media](https://dops.media).**
 >
-> - **Download:** [dops.media](https://dops.media) — Windows 10/11, Linux x64 and macOS 13+ (Apple Silicon); NVIDIA or AMD Radeon GPU from 8 GB. 7-day trial with a key sent to your email.
-> - **Subscription — $9.49/month or $99/year (990 ₽ / 9 900 ₽):** every update on release day and commercial use — [dops.media/#pricing](https://dops.media/#pricing).
+> - **Download:** [dops.media](https://dops.media) — Windows 10/11, Linux x64 and macOS 13+ (Apple Silicon); NVIDIA or AMD Radeon GPU from 8 GB. The whole 3D studio is free forever for personal projects; the content studio has a 7-day free trial.
+> - **Selling games or assets? Commercial license — $9.49/month or $99/year (990 ₽ / 9 900 ₽):** commercial use, every update on release day and the content studio — [dops.media/#pricing](https://dops.media/#pricing).
 > - Guides and release notes: [dops.media/guides](https://dops.media/guides) · [dops.media/news](https://dops.media/news).
 > - This repository is an **archive**: the README below describes the old 0.4.x line, and the source code here is version 0.3.0 under the MIT License ([LICENSE](LICENSE)). Newer versions are distributed only from dops.media under their own licences.
 
