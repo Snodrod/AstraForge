@@ -4,8 +4,8 @@
 
 > **AstraForge — ИИ-3D для игр. Актуальная версия — на [dops.media/ru](https://dops.media/ru).**
 >
-> - **Скачать:** [dops.media/ru](https://dops.media/ru) — Windows 10/11, Linux x64 и macOS 13+ (Apple Silicon); видеокарта NVIDIA или AMD Radeon от 8 ГБ. Проба на 7 дней с ключом на почту.
-> - **Подписка — 990 ₽/мес или 9 900 ₽/год (9,49 $ / 99 $):** каждое обновление в день выхода и коммерческое использование — [dops.media/ru#pricing](https://dops.media/ru#pricing).
+> - **Скачать:** [dops.media/ru](https://dops.media/ru) — Windows 10/11, Linux x64 и macOS 13+ (Apple Silicon); видеокарта NVIDIA или AMD Radeon от 8 ГБ. Вся 3D-студия бесплатна навсегда для личных проектов; студия контента — 7 дней бесплатно.
+> - **Продаёте игры или ассеты — коммерческая подписка 990 ₽/мес или 9 900 ₽/год (9,49 $ / 99 $):** коммерческое использование, каждое обновление в день выхода и студия контента — [dops.media/ru#pricing](https://dops.media/ru#pricing).
 > - Гайды и новости выпусков: [dops.media/ru/guides](https://dops.media/ru/guides) · [dops.media/ru/news](https://dops.media/ru/news).
 > - Этот репозиторий — **архив**: README ниже описывает старую линейку 0.4.x, исходный код здесь — версия 0.3.0 под лицензией MIT ([LICENSE](LICENSE)). Новые версии распространяются только с dops.media по своим лицензиям.
 
